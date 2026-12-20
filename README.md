@@ -3,7 +3,7 @@
 # Recovery and Disabled course
 ━━━━━━━━━━━━━━━━━━━━
 
-### 🔹 MODULE 01 — BASIC REPORTING
+### 🔹 MODULE 01 —  REPORTING
 
 01. PRIVACY VIOLATION REPORT<br>
 02. FAKE PROFILE REPORT<br>
